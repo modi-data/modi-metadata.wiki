@@ -30,8 +30,9 @@ Environment secrets:
 ### Branch protection
 Setup branch protection for all branches with the following settings:
 - Branch name pattern: main
-- Require a pull reqeust before merging
+- Require a pull request before merging
     - Require review from **Code Owners**
+- Require status checks to pass
 - Allow force pushes
     - Specify who can force push -> Admin
 - Allow deletions
